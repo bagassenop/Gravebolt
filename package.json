@@ -1,0 +1,29 @@
+{
+  "name": "gravebolt",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun ./src/index.html",
+    "build": "bun scripts/build.ts",
+    "typecheck": "tsc --noEmit",
+    "assets": "bun scripts/prepare-assets.ts"
+  },
+  "dependencies": {
+    "@fontsource/grenze": "^6.0.2",
+    "@fontsource/grenze-gotisch": "^6.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@types/bun": "^1.5.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2"
+  }
+}
